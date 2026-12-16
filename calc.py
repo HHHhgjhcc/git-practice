@@ -7,4 +7,5 @@ def subtract(a, b):
 
 
 def multiply(a, b):
+    """返回 a 与 b 的乘积。"""
     return a * b

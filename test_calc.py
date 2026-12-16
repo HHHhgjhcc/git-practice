@@ -1,5 +1,5 @@
 import unittest
-from calc import add, subtract
+from calc import add, subtract, multiply
 
 
 class TestCalc(unittest.TestCase):
@@ -8,6 +8,12 @@ class TestCalc(unittest.TestCase):
 
     def test_subtract(self):
         self.assertEqual(subtract(5, 2), 3)
+
+    def test_multiply(self):
+        self.assertEqual(multiply(2, 3), 6)
+
+    def test_multiply_zero(self):
+        self.assertEqual(multiply(0, 5), 0)
 
 
 if __name__ == "__main__":
